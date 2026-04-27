@@ -1,32 +1,125 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>login</title>
-    
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg, #e0f7ff, #87ceeb, #ffffff);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #0b4f6c;
+        font-size: 32px;
+    }
+
+    body > div {
+        margin: 10px 0;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+        color: #0b4f6c;
+    }
+
+    input[type="text"],
+input[type="tel"],
+input[type="email"],
+textarea {
+    width: 320px;
+    padding: 12px;
+    border: 1px solid #b0dff5;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+input[type="radio"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+    textarea {
+        resize: none;
+        height: 80px;
+    }
+
+    button {
+        width: 320px;
+        padding: 12px;
+        background: #4da8da;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #0b4f6c;
+    }
+    input[type="radio"] + label {
+    display: inline;
+    margin-right: 15px;
+    font-weight: normal;
+}
+</style>
 </head>
+
 <body>
     <h1>Enter Details</h1>
     <div>
-        <label for = "name" >Name</label>
-        <input id = "name" type = "text" placeholder = "Enter name ">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Enter name ">
     </div>
     <div>
-         <label for = "Phone" >Phone</label>
-        <input id = "Phone" type = "tel" placeholder = "Enter Phone ">
+        <label for="Phone">Phone</label>
+        <input id="Phone" type="tel" placeholder="Enter Phone ">
     </div>
     <div>
-         <label for = "email" >Email</label>
-        <input id = "email" type = "email" placeholder = "Enter email ">
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="Enter email ">
     </div>
     <div>
-        <label for = "Adress">Address</label>
-        <textarea name = "Address" id = "Adress" placeholder = "Enter Address"></textarea>
+        <label for="Adress">Address</label>
+        <textarea name="Address" id="Adress" placeholder="Enter Address"></textarea>
     </div>
     <div>
-        <button type = "submit"> Submit</button>
+    <label>Gender:</label>
+    <input type="radio" id="male" name="gender">
+    <label for="male">Male</label>
+
+    <input type="radio" id="female" name="gender">
+    <label for="female">Female</label>
+
+    <input type="radio" id="other" name="gender">
+    <label for="other">Other</label>
+</div>
+    <div>
+        <button type="submit"> Submit</button>
     </div>
-     
+
 </body>
+
 </html>
